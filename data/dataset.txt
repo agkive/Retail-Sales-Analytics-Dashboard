@@ -1,0 +1,7 @@
+Dataset:
+Online Retail II Dataset
+
+Source:
+https://archive.ics.uci.edu/ml/datasets/Online+Retail+II
+
+The dataset is publicly available from the UCI Machine Learning Repository.
